@@ -55,10 +55,14 @@ _In this section provide information on the expected result, once the user perfo
 _In this section example on performing the steps to achieve the expected result._
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=l1HQnJ2OtVw">
+         <img src="https://img.youtube.com/vi/l1HQnJ2OtVw/0.jpg" style="width:100%;">
       </a>
 </div>
+
+https://youtu.be/l1HQnJ2OtVw
+
+
 
 ## Reference
 ### Summary
